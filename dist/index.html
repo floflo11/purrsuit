@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#27150e">
+<title>Purrsuit · A Christmas Cat Hunt</title>
+<link rel="icon" href="assets/merry.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="soundOn" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 9a1 1 0 011-1h3l5.2-4.3A1.1 1.1 0 0113 4.6v14.8a1.1 1.1 0 01-1.8.9L6 16H3a1 1 0 01-1-1z"/><path d="M16 8.4c2.1 2.1 2.1 5.1 0 7.2m3-10.3a9.7 9.7 0 010 13.4"/></symbol>
+<symbol id="soundOff" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 9a1 1 0 011-1h3l5.2-4.3A1.1 1.1 0 0113 4.6v14.8a1.1 1.1 0 01-1.8.9L6 16H3a1 1 0 01-1-1z"/><path d="m16 9 6 6m0-6-6 6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+<symbol id="shrink" viewBox="0 0 24 24"><path d="M4 9h5V4m11 5h-5V4M9 20v-5H4m11 5v-5h5"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C8 3.2 5 3.7 2 4.4v14.2c3-.7 6-1.2 10 1.4 4-2.6 7-2.1 10-1.4V4.4C19 3.7 16 3.2 12 6zm0 0v14"/></symbol>
+<symbol id="bulb" viewBox="0 0 24 24"><path d="M9 17c0-2.6-3.5-3.2-3.5-7a6.5 6.5 0 1113 0c0 3.8-3.5 4.4-3.5 7z" fill="#ffdc67" stroke="#ffdf85"/><path d="M10 20h4m-3 2h2M12 1V0M4 4 2.5 2.5M20 4l1.5-1.5M3 11H1m20 0h2" stroke="#ffdf85"/><path d="m10.3 10 1.7 2 1.7-2M12 12v4" stroke-width="1.4" stroke="#b06b23"/></symbol>
+<symbol id="question" viewBox="0 0 24 24"><path d="M7.6 8.2a4.58 4.58 0 019 .6c0 3.6-4.55 3.38-4.55 6.15" stroke-width="2.7"/><circle cx="12" cy="19.25" r="1.55" stroke="none" fill="currentColor"/></symbol>
+<symbol id="mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 2v8M5 10h14"/><path fill="currentColor" d="M6 9q0-5 5-6v6z"/></symbol>
+<symbol id="drag" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M9 5l3-3 3 3M5 9l-3 3 3 3m14-6 3 3-3 3M9 19l3 3 3-3"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.6"/><path d="M16 16l6 6M7.4 10.5h6.2m-3.1-3.1v6.2"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="movie" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m16 10 6-4v12l-6-4"/></symbol>
+<symbol id="camera" viewBox="0 0 24 24"><path d="M3.5 6.5H7l2-3h6l2 3h3.5a2 2 0 012 2v10a2 2 0 01-2 2h-17a2 2 0 01-2-2v-10a2 2 0 012-2Z"/><circle cx="12" cy="13" r="4.3"/></symbol>
+<symbol id="paw" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><ellipse cx="4" cy="10" rx="2.6" ry="3.5" transform="rotate(-24 4 10)"/><ellipse cx="20" cy="10" rx="2.6" ry="3.5" transform="rotate(24 20 10)"/><ellipse cx="9" cy="5" rx="2.45" ry="3.45"/><ellipse cx="15" cy="5" rx="2.45" ry="3.45"/><path d="M5 16q7-12 14 0c2.5 4.4-.6 7-4 5.4q-3-1.5-6 0c-3.4 1.6-6.5-1-4-5.4"/></g></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M3.5 10a8.7 8.7 0 11.8 6M3.5 4v6h6"/></symbol>
+<symbol id="xmark" viewBox="0 0 24 24"><path d="M3 2h5.8L21 22h-5.8zM3 22l7.3-8.6M21 2l-7.4 8.5" stroke-width="1.9"/></symbol>
+</defs></svg>
+<main id="game">
+ <canvas id="view" role="application" aria-label="Purrsuit. Find sixteen cats in the Christmas room. Click a cat to toss the yarn. Drag to look around and scroll to zoom. Press H for a hint or question mark for help." tabindex="0"></canvas>
+ <div class="vignette"></div>
+ <div id="hearts"></div>
+ <div id="aim" aria-hidden="true"><i></i></div>
+ <div id="glove"><img src="assets/mitten.webp" draggable="false" alt=""></div>
+ <section id="hud" aria-label="Game controls">
+  <button class="glass score" id="score" title="Open cat album" aria-label="Open cat album"><img src="assets/merry.webp" alt=""><span><strong><b id="count">0</b> <i>/</i> 16</strong><small>Cats found</small></span></button>
+  <nav id="tools">
+    <button class="glass round" id="audio" aria-label="Mute sound" title="Mute sound (M)"><svg><use href="#soundOn"/></svg></button>
+    <button class="glass round" id="help" aria-label="How to play" title="How to play (?)"><svg><use href="#question"/></svg></button>
+    <button class="glass round" id="full" aria-label="Full screen" title="Full screen (F)"><svg><use href="#expand"/></svg></button>
+  </nav>
+  <div id="actions">
+    <button class="glass button" id="hint" title="Hint (H)"><svg class="bulb"><use href="#bulb"/></svg><span>Hint</span></button>
+    <button class="glass button" id="album" title="Cat album (A)"><svg><use href="#book"/></svg>Album</button>
+  </div>
+  <div id="guide">
+    <span><svg><use href="#mouse"/></svg><span class="desktop">Click to throw</span><span class="touch">Tap to throw</span></span>
+    <span><svg><use href="#drag"/></svg>Drag to look</span>
+    <span><svg><use href="#zoom"/></svg><span class="desktop">Scroll to zoom</span><span class="touch">Pinch to zoom</span></span>
+  </div>
+  <button id="resetView" class="glass button" hidden><svg><use href="#reset"/></svg>Reset view</button>
+ </section>
+ <div id="clue" class="glass" hidden><svg class="bulb"><use href="#bulb"/></svg><span id="clueText"></span><button class="locate">Show me</button><button class="clear" aria-label="Close hint"><svg><use href="#close"/></svg></button></div>
+ <div id="ring" hidden></div>
+ <div id="friend" hidden><div id="met"><span id="breed"></span><h2 id="name"></h2><p id="quip"></p></div><div id="hugActions">
+  <button class="glass button" id="picture"><svg><use href="#camera"/></svg><span><span class="long">Save </span>photo</span></button>
+  <button class="glass button" id="clip" hidden><svg><use href="#movie"/></svg><span><span class="long">Save </span>clip</span></button>
+  <button class="button gold" id="continue">Keep looking</button>
+ </div></div>
+ <div id="rec" hidden><span>Making your clip… <b id="progress">0%</b></span></div>
+ <div id="notice" role="status" hidden></div>
+ <div class="a11y" id="status" aria-live="polite"></div>
+ <div id="load"><img src="assets/merry.webp" alt=""><h1>Purrsuit</h1><div id="loading">Warming up the fireplace…</div></div>
+</main>
+<dialog id="modal" aria-labelledby="panelTitle">
+ <button class="round" id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button>
+ <div id="content"></div>
+</dialog>
+<script type="module" src="main.js"></script>
+</body></html>

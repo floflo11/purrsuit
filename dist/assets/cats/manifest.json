@@ -1,0 +1,306 @@
+[
+  {
+    "id": 0,
+    "breed": "Domestic Shorthair",
+    "coat": "Ginger tabby",
+    "eyes": [
+      [
+        0.37143,
+        0.47005
+      ],
+      [
+        0.66905,
+        0.47005
+      ]
+    ],
+    "eyeWidth": 0.12381,
+    "eyeHeight": 0.10369,
+    "width": 420,
+    "height": 434
+  },
+  {
+    "id": 1,
+    "breed": "Bombay",
+    "coat": "Jet black",
+    "eyes": [
+      [
+        0.38278,
+        0.47685
+      ],
+      [
+        0.69378,
+        0.47685
+      ]
+    ],
+    "eyeWidth": 0.12919,
+    "eyeHeight": 0.10417,
+    "width": 418,
+    "height": 432
+  },
+  {
+    "id": 2,
+    "breed": "Turkish Angora",
+    "coat": "Snow white",
+    "eyes": [
+      [
+        0.4057,
+        0.46189
+      ],
+      [
+        0.66447,
+        0.45958
+      ]
+    ],
+    "eyeWidth": 0.10965,
+    "eyeHeight": 0.09469,
+    "width": 456,
+    "height": 433
+  },
+  {
+    "id": 3,
+    "breed": "British Shorthair",
+    "coat": "Blue gray",
+    "eyes": [
+      [
+        0.37071,
+        0.45199
+      ],
+      [
+        0.67506,
+        0.45199
+      ]
+    ],
+    "eyeWidth": 0.12128,
+    "eyeHeight": 0.10539,
+    "width": 437,
+    "height": 427
+  },
+  {
+    "id": 4,
+    "breed": "Domestic Shorthair",
+    "coat": "Tuxedo",
+    "eyes": [
+      [
+        0.33659,
+        0.47442
+      ],
+      [
+        0.65122,
+        0.47442
+      ]
+    ],
+    "eyeWidth": 0.13171,
+    "eyeHeight": 0.10698,
+    "width": 410,
+    "height": 430
+  },
+  {
+    "id": 5,
+    "breed": "Siamese",
+    "coat": "Seal point",
+    "eyes": [
+      [
+        0.36038,
+        0.48843
+      ],
+      [
+        0.6611,
+        0.48611
+      ]
+    ],
+    "eyeWidth": 0.12888,
+    "eyeHeight": 0.10185,
+    "width": 419,
+    "height": 432
+  },
+  {
+    "id": 6,
+    "breed": "Domestic Shorthair",
+    "coat": "Calico",
+    "eyes": [
+      [
+        0.37678,
+        0.48611
+      ],
+      [
+        0.68009,
+        0.48611
+      ]
+    ],
+    "eyeWidth": 0.12796,
+    "eyeHeight": 0.10648,
+    "width": 422,
+    "height": 432
+  },
+  {
+    "id": 7,
+    "breed": "American Shorthair",
+    "coat": "Silver tabby",
+    "eyes": [
+      [
+        0.37915,
+        0.49192
+      ],
+      [
+        0.68957,
+        0.49192
+      ]
+    ],
+    "eyeWidth": 0.13033,
+    "eyeHeight": 0.10393,
+    "width": 422,
+    "height": 433
+  },
+  {
+    "id": 8,
+    "breed": "Maine Coon",
+    "coat": "Brown tabby",
+    "eyes": [
+      [
+        0.41514,
+        0.44045
+      ],
+      [
+        0.63761,
+        0.44045
+      ]
+    ],
+    "eyeWidth": 0.09174,
+    "eyeHeight": 0.0764,
+    "width": 436,
+    "height": 445
+  },
+  {
+    "id": 9,
+    "breed": "Abyssinian",
+    "coat": "Ruddy cinnamon",
+    "eyes": [
+      [
+        0.34795,
+        0.44009
+      ],
+      [
+        0.65479,
+        0.43779
+      ]
+    ],
+    "eyeWidth": 0.12877,
+    "eyeHeight": 0.08986,
+    "width": 365,
+    "height": 434
+  },
+  {
+    "id": 10,
+    "breed": "Bengal",
+    "coat": "Golden rosette",
+    "eyes": [
+      [
+        0.38542,
+        0.46364
+      ],
+      [
+        0.69271,
+        0.45909
+      ]
+    ],
+    "eyeWidth": 0.125,
+    "eyeHeight": 0.08409,
+    "width": 384,
+    "height": 440
+  },
+  {
+    "id": 11,
+    "breed": "Domestic Shorthair",
+    "coat": "Tortoiseshell",
+    "eyes": [
+      [
+        0.33661,
+        0.43508
+      ],
+      [
+        0.62899,
+        0.43508
+      ]
+    ],
+    "eyeWidth": 0.12531,
+    "eyeHeight": 0.09567,
+    "width": 407,
+    "height": 439
+  },
+  {
+    "id": 12,
+    "breed": "Ragdoll",
+    "coat": "Seal bicolor",
+    "eyes": [
+      [
+        0.39381,
+        0.4507
+      ],
+      [
+        0.64381,
+        0.44366
+      ]
+    ],
+    "eyeWidth": 0.10619,
+    "eyeHeight": 0.08685,
+    "width": 452,
+    "height": 426
+  },
+  {
+    "id": 13,
+    "breed": "Sphynx",
+    "coat": "Pink",
+    "eyes": [
+      [
+        0.35038,
+        0.46588
+      ],
+      [
+        0.68286,
+        0.46118
+      ]
+    ],
+    "eyeWidth": 0.13043,
+    "eyeHeight": 0.09647,
+    "width": 391,
+    "height": 425
+  },
+  {
+    "id": 14,
+    "breed": "Scottish Fold",
+    "coat": "Cream",
+    "eyes": [
+      [
+        0.37931,
+        0.38847
+      ],
+      [
+        0.66897,
+        0.38095
+      ]
+    ],
+    "eyeWidth": 0.12414,
+    "eyeHeight": 0.11028,
+    "width": 435,
+    "height": 399
+  },
+  {
+    "id": 15,
+    "breed": "Norwegian Forest",
+    "coat": "Smoke and white",
+    "eyes": [
+      [
+        0.41685,
+        0.41315
+      ],
+      [
+        0.64967,
+        0.4108
+      ]
+    ],
+    "eyeWidth": 0.09756,
+    "eyeHeight": 0.08451,
+    "width": 451,
+    "height": 426
+  }
+]
